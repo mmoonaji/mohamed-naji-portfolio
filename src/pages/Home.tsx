@@ -34,6 +34,7 @@ export function Home() {
       label: 'WhatsApp',
     },
     { href: 'mailto:mohanaje7@gmail.com', label: 'Email' },
+    { href: isRtl ? '/cv-ar.pdf' : '/cv.pdf', label: isRtl ? 'السيرة الذاتية' : 'CV' },
   ];
 
   const services = (t('services.items', { returnObjects: true }) as any[]) || [];

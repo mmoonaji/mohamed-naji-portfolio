@@ -9,8 +9,8 @@
   },
   "hero": {
     "name": "Mohamed Naji",
-    "title": "Frontend Engineer | Secure Software Developer",
-    "status": "Available for Direct Projects & Remote Contracts",
+    "title": "Cybersecurity Graduate | Secure Software Developer",
+    "status": "Graduated 2026 · Available for Projects & Remote Contracts",
     "title1": "Secure Web Applications",
     "title2": "Performance Meets Security",
     "subtitle": "I design and build high-performance web applications and e-commerce platforms, combining modern user experience with robust cybersecurity.",
@@ -21,8 +21,8 @@
   },
   "about": {
     "title": "About Me",
-    "p1": "I build fast e-commerce storefronts and secure business systems engineered for mobile reliability.",
-    "p2": "Built and operated the live Joudah & JoudaStock ecosystem from scratch: serving 800+ users with a 3-warehouse inventory engine and offline-ready POS.",
+    "p1": "Cybersecurity graduate (2026) and secure software developer. I build fast e-commerce storefronts and business systems engineered for mobile reliability and financial control.",
+    "p2": "Built and operated the live jouda & JoudaStock ecosystem from scratch: serving 1,800+ visitors with a 4-warehouse inventory engine, offline-ready POS, and financial safeguards — idempotent transactions, audit trails, and role-based access.",
     "qualityNum": "Live E-commerce Project",
     "quality": "Jouda Food Platform",
     "secureTitle": "Connected Systems",
@@ -45,16 +45,16 @@
     "readCaseStudy": "Read Case Study",
     "items": {
       "jouda-food": {
-        "title": "Joudah",
+        "title": "jouda",
         "category": "Digital Product Ecosystem (E-Commerce & ERP)",
         "description": "Integrated digital ecosystem for celiac disease patients. 1-year production ownership spanning high-conversion storefront, offline-first PWA, and automated ingredient safety verification.",
-        "image": "/jouda-food.jpg",
+        "image": "/jouda.webp",
         "layout": "mobile"
       },
       "inventory-system": {
         "title": "JoudaStock",
         "category": "Business Management Platform",
-        "description": "Multi-branch business engine managing 3 warehouses, branch staff, and real-time stock sync with idempotent cash transactions and audit trails.",
+        "description": "Multi-branch business engine managing 4 warehouses, branch staff, and real-time stock sync with idempotent cash transactions and audit trails.",
         "image": "/inventory-dashboard.jpg",
         "layout": "mobile"
       },
@@ -236,6 +236,9 @@
     "placeholder": "Project Visual Placeholder",
     "notFound": "Case Study Not Found",
     "return": "Return to Projects",
+    "before": "Before",
+    "after": "After",
+    "contactCta": "Contact me to discuss your project",
     "summary": "Executive Summary",
     "theEcosystem": "The Digital Ecosystem",
     "problem": "The Problem & Business Need",
@@ -251,72 +254,95 @@
     "metrics": "Impact & Performance Metrics",
     "lessons": "What I Actually Learned",
     "discussSimilar": "Discuss a Similar Project",
-    "pricingCtaTitle": "Running a store and want an ecosystem like Joudah?",
+    "pricingCtaTitle": "Running a store and want an ecosystem like jouda?",
     "pricingCtaDesc": "Explore execution packages and estimate your project budget and timeline in under a minute.",
     "pricingCtaButton": "Pricing & Scope Estimator"
   },
   "caseStudiesData": {
     "jouda-food": {
-      "title": "Joudah — AI-Assisted Digital Product Ecosystem",
-      "tagline": "An integrated digital ecosystem for celiac products, inventory & POS — built and continuously improved using AI-assisted engineering workflows.",
+      "title": "jouda Store",
+      "tagline": "Turning a specialty food store from manual spreadsheets into one integrated operations and sales system.",
       "url": "https://www.joudafood.com",
-      "image": "/jouda-food.jpg",
+      "image": "/jouda.webp",
       "layout": "mobile",
-      "category": "Digital Product Ecosystem (E-Commerce & ERP)",
-      "period": "2025 – 2026",
+      "category": "E-Commerce · Inventory (ERP) · Point of Sale (POS)",
+      "period": "April – December 2026",
       "liveLinks": [
-        { "label": "Customer Storefront (JoudaFood)", "url": "https://www.joudafood.com" },
-        { "label": "Warehouse & POS System (JoudaStock)", "url": "https://stock.joudafood.com" }
+        { "label": "Customer Storefront (JoudaFood)", "url": "https://www.joudafood.com" }
       ],
-      "summary": "Joudah is a comprehensive digital ecosystem built for a local business serving people with celiac disease and dietary restrictions. I took full ownership of designing, building, and continuously maintaining all its digital systems for nearly a year using disciplined, AI-assisted development workflows.",
+      "meta": [
+        { "label": "Client", "value": "jouda Store · Sana'a, Yemen" },
+        { "label": "Role", "value": "Systems Architect & Lead Full-Stack Developer" },
+        { "label": "Duration", "value": "7 months of continuous development" },
+        { "label": "Platforms", "value": "Web app (PWA) · Android · Admin & inventory dashboard" }
+      ],
       "metrics": [
-        { "value": "+800", "label": "Real Visitors", "sub": "August 2026" },
-        { "value": "+4,000", "label": "Page Views", "sub": "Continuous Engagement" },
-        { "value": "100%", "label": "Realtime Sync", "sub": "Storefront, Inventory & POS" },
-        { "value": "1 Year", "label": "In Production", "sub": "Continuous iteration & ops" }
+        { "value": "5.73M YER", "label": "Posted sales" },
+        { "value": "46.9%", "label": "Repeat customers", "sub": "out of 160 customers" },
+        { "value": "5.7 hrs", "label": "Median delivery" },
+        { "value": "−14.2", "label": "Cancellation drop", "sub": "from 34% to 19.8%" }
       ],
-      "problem": "The business faced a critical operational gap: scattered product management across disconnected spreadsheets, inventory discrepancies against floor sales, and the lack of a dependable digital hub for celiac patients who need strict, verified ingredient transparency in an environment with frequent internet instability.",
-      "goal": "Engineer a unified digital ecosystem that provides a safe, calming shopping experience for patients, while equipping warehouse and retail staff with real-time inventory, order fulfillment, and offline-capable POS tools.",
-      "role": "I acted as the sole product engineer and technical product lead: translating business challenges into strict specifications, authoring architecture & context documents, orchestrating autonomous AI coding agents, designing UI/UX layouts, conducting end-to-end testing, resolving complex bugs, and managing production releases.",
-      "ecosystem": [
-        { "title": "Customer Storefront (PWA)", "desc": "High-performance Progressive Web App enabling instant ordering, ingredient verification, and fluid single-handed navigation." },
-        { "title": "Operations & Inventory (JoudaStock)", "desc": "Centralized backoffice dashboard managing catalog items, stock thresholds, supplier data, and offline-first reading." },
-        { "title": "Cloud POS Terminal", "desc": "Rapid point-of-sale checkout interface for store clerks with instant syncing upon reconnection." },
-        { "title": "AI Product Checker", "desc": "Intelligent analyzer assessing package ingredient labels to assist patients in confirming dietary safety." }
+      "sections": [
+        {
+          "title": "The Problem",
+          "text": "The store ran on 7 separate Google Sheets. As sales grew and warehouses multiplied, three problems emerged:",
+          "items": [
+            "Selling out-of-stock products due to delayed manual updates between store and warehouse",
+            "Hard to track cash and transfers held by drivers and POS staff",
+            "Verbal changes to invoices and quantities with no audit trail"
+          ]
+        },
+        {
+          "title": "Before & After",
+          "compare": [
+            { "label": "Data", "before": "7 separate sheets", "after": "One database for all operations" },
+            { "label": "Stock counts", "before": "Verbal corrections with no record", "after": "149 documented counts that found and reconciled 2,343 units of variance" },
+            { "label": "Financial control", "before": "Invoices could be deleted or edited", "after": "Deletion blocked; corrections via documented reversal entries" },
+            { "label": "Sales channels", "before": "Orders arrived at random", "after": "Online store, POS and driver management in one system" }
+          ]
+        },
+        {
+          "title": "Business Impact",
+          "scroll": true,
+          "items": [
+            { "title": "Mobile-first shopping", "text": "83% of visits come from mobile. 1,793 visitors and 4,676 page views in the last 31 days." },
+            { "title": "Direct sales", "text": "Online orders worth 4.24M YER and POS sales worth 1.45M YER, across 4 warehouses and 6 active staff, in one system." },
+            { "title": "Cash & driver custody", "text": "79% of payments are cash. A dual custody ledger recorded over 1,190 entries; no order closes until it is settled financially and in stock." },
+            { "title": "In-store features", "text": "A gluten checker and a knowledge section, inside the store itself." }
+          ]
+        },
+        {
+          "title": "Technical Architecture",
+          "items": [
+            { "title": "Frontend", "text": "React + Vite as a PWA, wrapped with Capacitor for Android." },
+            { "title": "Backend & data", "text": "Supabase: PostgreSQL with RPC, Storage and Realtime. Hosted on Vercel." },
+            { "title": "Offline mode", "text": "A queue sends orders and stock movements once the network returns." }
+          ]
+        },
+        {
+          "title": "Key Decision: One Database",
+          "text": "The store and inventory were two projects with two databases and a sync job between them. Products got stuck and differences appeared. Instead of building message queues to hide the problem, I merged 18 store tables into the inventory database and removed the sync layer. Result: a single source of truth."
+        },
+        {
+          "title": "Reliability & Financial Safety",
+          "items": [
+            "Idempotency: 119 keys on invoices, stock movements and counts prevent duplicate operations on weak networks or repeated taps",
+            "Financial writes go only through server functions (service_role)",
+            "13 triggers block deletion of any financial or stock record; corrections are documented reversal entries in an audit log of 2,094 events"
+          ]
+        },
+        {
+          "title": "Real Production Fixes",
+          "items": [
+            "The profit report subtracted discounts after totals. The function now deducts 332,562 YER in discounts across 122 invoices",
+            "Duplicate WhatsApp agent orders: a 30-minute lock prevents two orders for the same customer"
+          ]
+        }
       ],
-      "solution": "Architected an end-to-end digital infrastructure connecting a user-friendly patient storefront with resilient back-office warehouse operations, ensuring zero data loss and instantaneous sync across all touchpoints.",
-      "workflow": [
-        { "step": "01", "title": "Requirements & Context Docs", "desc": "Deconstructing business friction into formal PRDs, domain models, and strict context files to ground AI agent reasoning." },
-        { "step": "02", "title": "AI Implementation via Agents", "desc": "Directing AI subagents (Claude Code / Agents) across isolated, well-scoped tickets adhering to strict coding standards." },
-        { "step": "03", "title": "Automated & E2E Verification", "desc": "Enforcing TypeScript strictness, linting suites, and E2E test suites on critical paths like checkout and inventory mutations." },
-        { "step": "04", "title": "Manual Profiling & DevTools", "desc": "Deep inspection of network payloads, memory footprints, layout shifts, and real-device touch responsiveness." },
-        { "step": "05", "title": "Deployment & Production Telemetry", "desc": "Continuous delivery via Vercel & Supabase, monitoring live error boundaries and database connection health." }
-      ],
-      "features": [
-        "Ultra-fast mobile-first PWA storefront with single-hand usability",
-        "Centralized inventory dashboard with automated low-stock triggers",
-        "Live POS terminal with offline-first reading and background sync",
-        "AI-powered ingredient scanner tailored for celiac safety",
-        "Granular role-based access control (RBAC) for floor and admin staff"
-      ],
-      "tech": [
-        "React 19",
-        "TypeScript",
-        "Tailwind CSS",
-        "Supabase (PostgreSQL & Auth)",
-        "AI-Assisted Workflows (Claude Code / Agents)",
-        "Vite",
-        "Vercel",
-        "Git / GitHub"
-      ],
-      "designDecisions": "Designed with a strict Mobile-First philosophy, reflecting the 85%+ mobile usage across both shoppers and floor clerks. Established a calm, high-legibility visual hierarchy that surfaces dietary allergen alerts clearly without triggering anxiety, paired with an understated palette that reduces cognitive fatigue during lengthy stock audits.",
-      "challenges": "A major challenge emerged in complex invoice tax and multi-tier discount calculations within the POS: AI models repeatedly asserted the edge-case math was resolved while discrepancies persisted in production scenarios. I shifted the workflow entirely: halted speculative generation, wrote an exhaustive unit-test suite with concrete edge cases, and decoupled calculation logic into pure deterministic functions until achieving 100% verification.",
-      "outcome": "Transformed Joudah from fragile manual records to an always-on digital operation, serving 800+ real visitors and 4,000+ page views in August 2026 alone with zero inventory sync conflicts.",
-      "lessons": [
-        "AI is an extraordinary multiplier for velocity, but requires an engineer who commands the architecture and enforces rigorous unit tests.",
-        "Precision in specs and context documentation is the sole barrier between modular architecture and context chaos when orchestrating AI agents.",
-        "Product engineering demands genuine empathy: digital tools serving vulnerable users must prioritize reliability and clarity above all else."
-      ]
+      "cta": {
+        "title": "Running a store with spreadsheets and scattered operations?",
+        "text": "Whether you run an online store, a branch network or a distribution company, I can build a system that connects sales, inventory and accounting in one place."
+      }
     },
     "inventory-system": {
       "title": "JoudaStock",
@@ -423,15 +449,15 @@
   },
   "contact": {
     "title": "Contact & Availability",
-    "subtitle": "Available for high-impact frontend engineering contracts, resilient business systems, and remote roles.",
+    "subtitle": "Open to training opportunities in financial systems, remote roles, and freelance projects. Reach out to discuss projects, collaborations, or just to say hi.",
     "whatsappCta": "Discuss a Project on WhatsApp",
     "emailCta": "mohanaje7@gmail.com",
     "timezone": "Based in Yemen (UTC+3) • Open to clients & teams worldwide",
-    "status": "Currently accepting new projects for Q3/Q4"
+    "status": "Available for projects, remote roles & financial-security training"
   },
   "pricing": {
     "backHome": "Home",
-    "viewJoudaCase": "Joudah Case Study",
+    "viewJoudaCase": "jouda Case Study",
     "currencyLabel": "Select Currency",
     "title": "Your Own Store, Tailored to Your Business",
     "subtitle": "From a simple store for taking orders to an integrated sales and inventory system. Pick the starting point that fits you.",

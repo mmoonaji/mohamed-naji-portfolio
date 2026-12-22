@@ -1,0 +1,179 @@
+<!doctype html>
+<!-- CV source. Regenerate public/cv.pdf after editing:
+     chrome --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="public\cv.pdf" "file:///F:/Projects/mohamed-naji-portfolio/scripts/cv.html" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mohamed Naji — CV</title>
+<style>
+  @page { size: A4; margin: 11mm 14mm 9mm; }
+  @media screen { body { width: 210mm; margin: 0 auto; padding: 11mm 14mm 9mm; } }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink: #101820; --muted: #5b6673; --accent: #0b5c6b; --rule: #d5dde4; }
+  html, body { background: #fff; }
+  body {
+    font-family: "Segoe UI", Calibri, Arial, sans-serif;
+    color: var(--ink);
+    font-size: 9.2pt;
+    line-height: 1.34;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page { width: 100%; }
+
+  header { border-bottom: 2.2px solid var(--accent); padding-bottom: 7px; }
+  h1 { font-size: 24pt; font-weight: 700; letter-spacing: 0.6px; line-height: 1.05; }
+  .headline { color: var(--accent); font-size: 10.5pt; font-weight: 600; margin-top: 3px; letter-spacing: 0.2px; }
+  .contact { margin-top: 5px; color: var(--muted); font-size: 8.8pt; }
+  .contact span + span::before { content: "  •  "; color: var(--rule); }
+  .contact a { color: var(--muted); text-decoration: none; }
+
+  section { margin-top: 7px; }
+  h2 {
+    font-size: 8.6pt; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+    color: var(--accent); padding-bottom: 2px; border-bottom: 1px solid var(--rule);
+    margin-bottom: 5px;
+  }
+  p.summary { text-align: justify; }
+
+  .entry { margin-bottom: 5px; }
+  .entry:last-child { margin-bottom: 0; }
+  .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .entry-title { font-weight: 700; font-size: 9.8pt; }
+  .entry-title .org { font-weight: 600; color: var(--accent); }
+  .entry-meta { color: var(--muted); font-size: 8.6pt; white-space: nowrap; }
+  .entry-sub { color: var(--muted); font-size: 8.8pt; font-style: italic; margin-top: 1px; }
+  ul { list-style: none; margin-top: 2.5px; }
+  li { padding-left: 11px; position: relative; margin-bottom: 1.2px; text-align: justify; }
+  li::before { content: ""; position: absolute; left: 1px; top: 0.58em; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+
+  .skill-row { display: flex; gap: 8px; margin-bottom: 2.5px; }
+  .skill-row b { flex: 0 0 105px; font-size: 9pt; }
+  .skill-row span { flex: 1; }
+
+  .certs { columns: 2; column-gap: 18px; }
+  .certs li { break-inside: avoid; text-align: left; margin-bottom: 2px; }
+  .certs .issuer { color: var(--muted); }
+
+  .small { color: var(--muted); font-size: 8.8pt; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>MOHAMED NAJI</h1>
+    <div class="headline">Cybersecurity Graduate · Secure Software Developer</div>
+    <div class="contact">
+      <span>Sana'a, Yemen</span>
+      <span>+967 770 859 270</span>
+      <span><a href="mailto:mohanaje7@gmail.com">mohanaje7@gmail.com</a></span>
+      <span><a href="https://github.com/mmoonaji">github.com/mmoonaji</a></span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">
+      Cybersecurity graduate (B.Sc., 2026; certificate pending issuance) with hands-on experience building and operating
+      production systems that handle financial records, inventory, and customer data. Practical work spans static and dynamic
+      malware analysis, vulnerability assessment, and network scanning, alongside real-world implementation of audit
+      trails, idempotent transactions, and role-based access control. Seeking a training opportunity at a financial
+      systems company to apply security fundamentals to banking operations and cyberattack detection and response.
+    </p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">B.Sc. in Cybersecurity <span class="org">— Al-Rasheed Smart University</span>, Sana'a, Yemen</div>
+        <div class="entry-meta">Sep 2021 – Graduated 2026</div>
+      </div>
+      <div class="entry-sub">Certificate pending issuance · Relevant coursework: Digital Forensics · Threats and Risk Management</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Practical Training</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Cybersecurity Trainee <span class="org">— Deep Safer</span></div>
+        <div class="entry-meta">1-month practical training</div>
+      </div>
+      <ul>
+        <li>Completed practical training covering core security concepts, technical workflows, and real-world cybersecurity environments.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">jouda &amp; JoudaStock <span class="org">— E-commerce, Inventory &amp; POS Platform</span></div>
+        <div class="entry-meta">Systems Architect &amp; Lead Developer · 2026</div>
+      </div>
+      <ul>
+        <li>Built and operated a live storefront, multi-warehouse inventory engine, and offline-capable POS serving 1,800+ visitors, 4 warehouses, and 6 staff.</li>
+        <li>Engineered financial safeguards: 119 idempotency keys on invoices, stock movements, and counts to prevent duplicate operations, 13 database triggers preventing deletion of financial records, documented reversal entries for corrections, and a 2,094-event audit log.</li>
+        <li>Restricted all financial writes to server-side functions and merged 18 store tables into a single PostgreSQL database (Supabase), eliminating sync drift and establishing one source of truth.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Securefusion <span class="org">— Malware Analysis Platform</span></div>
+        <div class="entry-meta">System Architect &amp; Security Analyst</div>
+      </div>
+      <ul>
+        <li>Designed a Python-based analysis pipeline that evaluates suspicious Windows files through static analysis, sandboxed dynamic analysis, and machine-learning detection.</li>
+        <li>Integrated threat intelligence feeds to enrich indicators of compromise (IOCs) and classify malware behavior, reducing reliance on signature-only detection.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Network Scanner &amp; Port Analyzer <span class="org">— In Progress</span></div>
+        <div class="entry-meta">Developer · Nmap, Bash, Linux</div>
+      </div>
+      <ul>
+        <li>Developing a Linux tool that automates host discovery and port/service enumeration with Nmap and summarizes exposed services for review.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Smartory <span class="org">— AI-Powered Inventory Management System</span></div>
+        <div class="entry-meta">Developer · 3-month project</div>
+      </div>
+      <ul>
+        <li>Built an inventory management system with Python, Bash automation, and MySQL, and modeled system workflows in Microsoft Visio.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skill-row"><b>Security</b><span>Static &amp; dynamic malware analysis, vulnerability assessment, threat &amp; risk management, threat intelligence &amp; IOC classification, network scanning (Nmap), secure coding, access control.</span></div>
+    <div class="skill-row"><b>Financial systems</b><span>Idempotent transactions, audit logging &amp; trail design, reversal-based corrections, role-based access control, PostgreSQL / Supabase (RLS, RPC), offline-first design.</span></div>
+    <div class="skill-row"><b>Languages &amp; tools</b><span>Python, Bash, SQL (MySQL, PostgreSQL), Linux, Git &amp; GitHub, Nmap, virtual environments, React &amp; TypeScript (web development), Microsoft Visio.</span></div>
+    <div class="skill-row"><b>Languages</b><span>Arabic (native) · English (Diploma in English Language, 2021)</span></div>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul class="certs">
+      <li>Vulnerability Assessment <span class="issuer">— Securway, 2024</span></li>
+      <li>Cybersecurity Fundamentals <span class="issuer">— Saṭer Platform, 2024</span></li>
+      <li>Linux 101 <span class="issuer">— Saṭer Platform, 2024</span></li>
+      <li>Python 101 <span class="issuer">— Saṭer Platform, 2024</span></li>
+      <li>Git Essentials <span class="issuer">— Saṭer Platform, 2024</span></li>
+      <li>Introduction to Cybersecurity <span class="issuer">— Cisco Networking Academy, 2022</span></li>
+      <li>International Computer Driving License (ICDL) <span class="issuer">— Communications Institute, 2021</span></li>
+      <li>Diploma in English Language <span class="issuer">— ExcelETA Institute, 2021</span></li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>
