@@ -79,6 +79,7 @@ export function Home() {
       const element = document.getElementById(location.hash.substring(1));
       if (element) {
         element.scrollIntoView({ behavior: 'smooth' });
+        window.history.replaceState(null, '', location.pathname + location.search);
       }
     } else {
       window.scrollTo(0, 0);
