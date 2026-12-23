@@ -8,8 +8,8 @@
   },
   "about": {
     "title": "About Me",
-    "p1": "Cybersecurity graduate (2026) and full-stack web developer. I build mobile-friendly online stores and internal operations tools with clear inventory and financial controls.",
-    "p2": "Built and ran the Jouda and JoudaStock platform from scratch: an e-commerce store serving 1,800+ visitors, a 4-warehouse inventory system, and an offline-capable POS backed by append-only accounting rules and role-based access."
+    "p1": "Software developer and cybersecurity specialist focused on turning complex ideas into clear, fast digital products. My work spans interactive web frontends with React, TypeScript, and Astro, alongside backend systems and databases in PostgreSQL and MySQL, with close attention to UI detail, reading comfort, and cross-device responsiveness.",
+    "p2": "On the security side, I have built tooling to inspect suspicious files and track indicators of compromise, alongside practical vulnerability assessment and network scanning. I treat every project as a complete system: fast performance, clean maintainable code, and data protected by real access and security controls."
   },
   "projects": {
     "title": "Selected Projects",

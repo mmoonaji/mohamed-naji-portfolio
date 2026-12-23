@@ -14,11 +14,9 @@ function App() {
 
   const [theme, setTheme] = useState<'light' | 'dark'>(() => {
     if (typeof window !== 'undefined') {
-      const savedTheme = localStorage.getItem('theme');
-      if (savedTheme) return savedTheme as 'light' | 'dark';
-      return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      return localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
     }
-    return 'dark';
+    return 'light';
   });
 
   useEffect(() => {
@@ -42,6 +40,7 @@ function App() {
 
   const toggleLanguage = () => {
     const newLang = i18n.language === 'en' ? 'ar' : 'en';
+    localStorage.setItem('i18nextLng', newLang);
     i18n.changeLanguage(newLang);
   };
 
