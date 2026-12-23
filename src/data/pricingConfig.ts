@@ -190,7 +190,7 @@ export function buildPricingWhatsAppUrl({
 }: WhatsAppQuoteParams): string {
   const message = isRtl
     ? [
-        'أهلاً محمد، شفت صفحة الأسعار وأرغب بطلب عرض سعر:',
+        'أهلاً محمد، اطلعت على صفحة الباقات وأرغب بطلب عرض سعر:',
         `• الباقة: ${tierName}`,
         `• الإضافات: ${addonLabels.length > 0 ? addonLabels.join('، ') : 'بدون إضافات'}`,
         `• التكلفة التقديرية: يبدأ من ${formattedPrice}`,

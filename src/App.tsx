@@ -34,7 +34,10 @@ function App() {
   useEffect(() => {
     document.documentElement.dir = i18n.language === 'ar' ? 'rtl' : 'ltr';
     document.documentElement.lang = i18n.language;
-    document.title = i18n.language === 'ar' ? 'محمد ناجي | محفظة أعمال' : 'Mohamed Naji | Portfolio';
+    document.title =
+      i18n.language === 'ar'
+        ? 'محمد ناجي | مطور ويب وأمن سيبراني'
+        : 'Mohamed Naji | Full-Stack Developer & Cybersecurity';
   }, [i18n.language]);
 
   const toggleLanguage = () => {

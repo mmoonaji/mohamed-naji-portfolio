@@ -30,10 +30,10 @@ export function Home() {
   const socialLinks = [
     { href: 'https://github.com/mmoonaji', label: 'GitHub' },
     {
-      href: 'https://wa.me/967770859270?text=Hi%20Mohamed,%20I%20would%20like%20to%20discuss%20a%20new%20project',
-      label: 'WhatsApp',
+      href: t('hero.whatsappUrl'),
+      label: isRtl ? 'واتساب' : 'WhatsApp',
     },
-    { href: 'mailto:mohanaje7@gmail.com', label: 'Email' },
+    { href: 'mailto:mohanaje7@gmail.com', label: isRtl ? 'البريد' : 'Email' },
     { href: isRtl ? '/cv-ar.pdf' : '/cv.pdf', label: isRtl ? 'السيرة الذاتية' : 'CV' },
   ];
 

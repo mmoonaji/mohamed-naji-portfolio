@@ -1,466 +1,292 @@
 {
-  "nav": {
-    "about": "About",
-    "projects": "Projects",
-    "services": "How I Help",
-    "howWeWork": "How We Work",
-    "contact": "Contact",
-    "lang": "العربية"
-  },
   "hero": {
     "name": "Mohamed Naji",
-    "title": "Cybersecurity Graduate | Secure Software Developer",
-    "status": "Graduated 2026 · Available for Projects & Remote Contracts",
-    "title1": "Secure Web Applications",
-    "title2": "Performance Meets Security",
-    "subtitle": "I design and build high-performance web applications and e-commerce platforms, combining modern user experience with robust cybersecurity.",
-    "discuss": "Discuss Your Project",
-    "viewProjects": "Explore Projects",
-    "whatsappText": "Hi Mohamed, I would like to discuss a new project",
-    "whatsappUrl": "https://wa.me/967770859270?text=Hi%20Mohamed,%20I%20would%20like%20to%20discuss%20a%20new%20project"
+    "title": "Cybersecurity Graduate (2026) · Full-Stack Web Developer",
+    "status": "Available for Projects & Remote Roles",
+    "whatsappText": "Hi Mohamed, I'd like to discuss a new project",
+    "whatsappUrl": "https://wa.me/967770859270?text=Hi%20Mohamed%2C%20I'd%20like%20to%20discuss%20a%20new%20project"
   },
   "about": {
     "title": "About Me",
-    "p1": "Cybersecurity graduate (2026) and secure software developer. I build fast e-commerce storefronts and business systems engineered for mobile reliability and financial control.",
-    "p2": "Built and operated the live jouda & JoudaStock ecosystem from scratch: serving 1,800+ visitors with a 4-warehouse inventory engine, offline-ready POS, and financial safeguards — idempotent transactions, audit trails, and role-based access.",
-    "qualityNum": "Live E-commerce Project",
-    "quality": "Jouda Food Platform",
-    "secureTitle": "Connected Systems",
-    "secure": "Store + Inventory Workflow"
-  },
-  "whatIBuild": {
-    "title": "What I Build",
-    "subtitle": "Combining design, functionality, and security to create comprehensive digital solutions.",
-    "webTitle": "Web & E-commerce Systems",
-    "webDesc": "Modern, responsive storefronts and web applications focused on conversion and user experience.",
-    "invTitle": "Inventory & Business Tools",
-    "invDesc": "Integrated backend systems to manage stock, operations, and connect multiple branches.",
-    "cyberTitle": "Cybersecurity Analysis Projects",
-    "cyberDesc": "Tools and systems for static/dynamic analysis, threat intelligence, and vulnerability assessment."
+    "p1": "Cybersecurity graduate (2026) and full-stack web developer. I build mobile-friendly online stores and internal operations tools with clear inventory and financial controls.",
+    "p2": "Built and ran the Jouda and JoudaStock platform from scratch: an e-commerce store serving 1,800+ visitors, a 4-warehouse inventory system, and an offline-capable POS backed by append-only accounting rules and role-based access."
   },
   "projects": {
-    "title": "Featured Projects",
-    "count": "5 Selected Systems",
-    "preview": "Project Preview",
-    "readCaseStudy": "Read Case Study",
+    "title": "Selected Projects",
+    "count": "5 Projects",
     "items": {
       "jouda-food": {
-        "title": "jouda",
-        "category": "Digital Product Ecosystem (E-Commerce & ERP)",
-        "description": "Integrated digital ecosystem for celiac disease patients. 1-year production ownership spanning high-conversion storefront, offline-first PWA, and automated ingredient safety verification.",
+        "title": "Jouda",
+        "category": "E-Commerce & Operations",
+        "description": "Web storefront and Android app for gluten-free products, connected to inventory, delivery, and driver cash settlement with offline order support.",
         "image": "/jouda.webp",
         "layout": "mobile"
       },
       "inventory-system": {
         "title": "JoudaStock",
-        "category": "Business Management Platform",
-        "description": "Multi-branch business engine managing 4 warehouses, branch staff, and real-time stock sync with idempotent cash transactions and audit trails.",
+        "category": "Inventory & POS",
+        "description": "Back-office system for 4 warehouses and POS terminals with offline caching, idempotent financial entries, and role-based staff permissions.",
         "image": "/inventory-dashboard.jpg",
         "layout": "mobile"
       },
       "malware-analysis": {
         "title": "Securefusion",
-        "category": "Cybersecurity Project",
-        "description": "Cybersecurity research platform for static and dynamic malware behavior analysis, threat intelligence mapping, and indicator of compromise (IOC) classification.",
+        "category": "Cybersecurity",
+        "description": "Python pipeline for inspecting suspicious Windows executables using static analysis, sandboxed execution, ML classification, and IOC matching.",
         "layout": "desktop"
       },
       "masarcode": {
         "title": "MasarCode",
-        "category": "Educational Platform",
-        "description": "Interactive engineering guide and technical roadmap platform for Arab developers, built with deep typography and high-density readability.",
+        "category": "Docs & Education",
+        "description": "Fast Arabic developer reference covering web development, PostgreSQL, and Supabase, built with Astro, MDX, and instant search.",
         "image": "/masarcode.png",
         "layout": "desktop"
       },
       "asir": {
         "title": "Asir Store",
-        "category": "Modern E-commerce",
-        "description": "High-performance editorial e-commerce storefront with instantaneous cart transactions, fluid typography, and PWA capabilities.",
+        "category": "E-Commerce PWA",
+        "description": "Bilingual storefront PWA built with React and Tailwind CSS, focused on clean product presentation and a quick slide-over cart.",
         "image": "/asir.png",
         "layout": "desktop"
       }
     }
   },
   "services": {
-    "title": "How I Can Help You",
-    "subtitle": "Comprehensive digital solutions combining modern development with robust security.",
+    "title": "How I Can Help",
     "items": [
       {
-        "title": "Secure Web Application Development",
-        "description": "Building fast, modern, and scalable web applications while adhering to secure development best practices."
+        "title": "Storefronts & Web Apps",
+        "description": "Fast mobile web apps, PWAs, and Android storefronts with server-side validation for pricing, coupons, and orders."
       },
       {
-        "title": "System Development & Service Integration",
-        "description": "Designing and developing dashboards, business management systems, and integrating databases and APIs to build comprehensive solutions that support business growth."
+        "title": "Inventory & Operations Systems",
+        "description": "Dashboards connecting sales, warehouses, POS terminals, and driver settlements in one database with role-based permissions."
       },
       {
-        "title": "Application Security",
-        "description": "Analyzing applications, discovering security vulnerabilities, reviewing code quality, and contributing to building more secure and reliable software."
+        "title": "Application Security & Hardening",
+        "description": "Vulnerability checks, PostgreSQL Row-Level Security (RLS) reviews, and isolating sensitive customer data before launch."
       }
     ],
-    "pricingLink": "View e-commerce & business system pricing packages"
-  },
-  "howWeWork": {
-    "title": "How We Work Together",
-    "subtitle": "A transparent 4-step process turning your ideas into reliable, secure digital products.",
-    "steps": [
-      {
-        "num": "01",
-        "title": "Understanding Requirements",
-        "description": "Discussing project details and business goals to recommend the ideal technical stack."
-      },
-      {
-        "num": "02",
-        "title": "Planning & UI/UX Design",
-        "description": "Mapping system architecture and intuitive user interfaces before writing a line of code."
-      },
-      {
-        "num": "03",
-        "title": "Development & Security Hardening",
-        "description": "Building with modern frameworks while performing security audits to prevent vulnerabilities."
-      },
-      {
-        "num": "04",
-        "title": "Deployment & Support",
-        "description": "Launching securely on cloud servers and providing ongoing technical support."
-      }
-    ]
-  },
-  "skills": {
-    "title": "Skills & Tools",
-    "frontend": "Frontend & UI",
-    "cyber": "Cybersecurity",
-    "tools": "Development Tools",
-    "design": "Design",
-    "items": {
-      "frontend": [
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "HTML/CSS",
-        "JavaScript",
-        "UI Design Fundamentals",
-        "Responsive Design"
-      ],
-      "cyber": [
-        "Threat & Vulnerability Analysis",
-        "Malware Analysis",
-        "Static Analysis",
-        "Dynamic Analysis",
-        "Threat Intelligence",
-        "Hack The Box",
-        "TryHackMe"
-      ],
-      "tools": [
-        "VS Code",
-        "Cursor",
-        "Git",
-        "GitHub",
-        "Vercel",
-        "Namecheap",
-        "AI Coding Tools"
-      ],
-      "design": [
-        "Canva",
-        "Photoshop Basics",
-        "Logo Design Basics",
-        "AI Design Tools"
-      ]
-    }
-  },
-  "experience": {
-    "title": "Experience & Education",
-    "practicalTitle": "Practical Experience",
-    "duration": "Duration: One Month",
-    "role": "Cybersecurity Trainee",
-    "company": "Deep Safer",
-    "desc": "Completed practical cybersecurity training with exposure to security concepts, technical workflows, and real-world cybersecurity environments.",
-    "educationTitle": "Education & Training",
-    "items": [
-      {
-        "title": "Bachelor's Degree in Cybersecurity",
-        "institution": "Al-Rasheed Smart University"
-      },
-      {
-        "title": "Threats and Vulnerability Analysis",
-        "institution": "SecureWay"
-      },
-      {
-        "title": "Computer Driving License",
-        "institution": "General Telecommunications Institute"
-      },
-      {
-        "title": "Customer Service, Business Mgt, Office Mgt & Personal Marketing",
-        "institution": "Al-Rasheed Languages and Skills Center"
-      },
-      {
-        "title": "English Language Studies (Pre-Intermediate)",
-        "institution": "Excel Institute"
-      }
-    ]
+    "pricingLink": "Need a store or operations system? View packages & estimate cost"
   },
   "contact": {
-    "title": "Let’s build something useful together.",
-    "subtitle": "Open to remote opportunities and jobs in Yemen. Reach out to discuss projects, collaborations, or just to say hi.",
-    "emailLabel": "Email",
-    "githubLabel": "GitHub",
-    "locationLabel": "Location",
-    "locationValue": "Sana'a, Yemen",
-    "formName": "Name",
-    "formNamePH": "John Doe",
-    "formEmail": "Email",
-    "formEmailPH": "john@example.com",
-    "formSubject": "Subject",
-    "formSubjectPH": "Project Inquiry",
-    "formMessage": "Message",
-    "formMessagePH": "How can I help you?",
-    "formSubmit": "Send Message",
-    "formNotice": "Note: Submitting this form will open your email app with your message pre-filled. You can also write directly to mohanaje7@gmail.com.",
-    "emailBodyName": "Name",
-    "emailBodyEmail": "Email",
-    "emailBodyMessage": "Message"
-  },
-  "footer": {
-    "desc": "Cybersecurity graduate building useful web products, e-commerce systems, and business tools with a security-aware mindset. Based in Sana'a, Yemen.",
-    "builtBy": "Built by Mohamed Naji",
-    "location": "Sana'a, Yemen",
-    "rights": "All rights reserved."
+    "title": "Contact & Availability",
+    "subtitle": "Available for freelance projects, remote contracts, and software or security engineering roles. Reach out directly on WhatsApp or by email.",
+    "whatsappCta": "Chat on WhatsApp",
+    "emailCta": "mohanaje7@gmail.com",
+    "timezone": "Sana'a, Yemen (UTC+3)",
+    "status": "Open to freelance & remote roles"
   },
   "notfound": {
     "subtitle": "Page not found",
-    "desc": "The page you are looking for doesn't exist or has been moved.",
-    "return": "Return Home"
+    "desc": "The link you followed may be broken, or the page may have been moved.",
+    "return": "Back to Home"
   },
   "caseStudy": {
-    "back": "Back to Home",
-    "visit": "Visit Store",
-    "placeholder": "Project Visual Placeholder",
-    "notFound": "Case Study Not Found",
-    "return": "Return to Projects",
+    "back": "Home",
+    "visit": "Open Live Site",
+    "notFound": "Project not found",
+    "return": "Back to Projects",
     "before": "Before",
     "after": "After",
-    "contactCta": "Contact me to discuss your project",
-    "summary": "Executive Summary",
-    "theEcosystem": "The Digital Ecosystem",
-    "problem": "The Problem & Business Need",
-    "goal": "The Goal",
-    "role": "My Role & Leadership",
-    "howIBuiltIt": "How I Built It (AI-Assisted Workflow)",
-    "solution": "The Technical Solution",
-    "features": "Key Capabilities",
-    "tech": "Tools & Technologies",
-    "designDecisions": "Design Decisions & UX Strategy",
-    "challenges": "Engineering Challenges & Debugging",
-    "outcome": "Impact & Results",
-    "metrics": "Impact & Performance Metrics",
-    "lessons": "What I Actually Learned",
-    "discussSimilar": "Discuss a Similar Project",
-    "pricingCtaTitle": "Running a store and want an ecosystem like jouda?",
-    "pricingCtaDesc": "Explore execution packages and estimate your project budget and timeline in under a minute.",
-    "pricingCtaButton": "Pricing & Scope Estimator"
+    "contactCta": "Discuss a similar project",
+    "summary": "Overview",
+    "theEcosystem": "System Components",
+    "problem": "Problem",
+    "goal": "Goal",
+    "role": "My Role",
+    "howIBuiltIt": "How It Was Built",
+    "solution": "Technical Solution",
+    "features": "Key Features",
+    "tech": "Tech Stack",
+    "designDecisions": "Design Decisions",
+    "challenges": "Challenges",
+    "outcome": "Outcome",
+    "lessons": "Lessons Learned",
+    "discussSimilar": "Discuss a similar project",
+    "pricingCtaButton": "Packages & Cost Estimator"
   },
   "caseStudiesData": {
     "jouda-food": {
-      "title": "jouda Store",
-      "tagline": "Turning a specialty food store from manual spreadsheets into one integrated operations and sales system.",
+      "title": "Jouda Platform",
+      "tagline": "An online storefront and Android/web app connected directly to multi-warehouse inventory, delivery, and driver cash settlement.",
       "url": "https://www.joudafood.com",
       "image": "/jouda.webp",
       "layout": "mobile",
-      "category": "E-Commerce · Inventory (ERP) · Point of Sale (POS)",
+      "category": "E-Commerce · Inventory · Delivery · Financial Settlement",
       "period": "April – December 2026",
       "liveLinks": [
-        { "label": "Customer Storefront (JoudaFood)", "url": "https://www.joudafood.com" }
-      ],
-      "meta": [
-        { "label": "Client", "value": "jouda Store · Sana'a, Yemen" },
-        { "label": "Role", "value": "Systems Architect & Lead Full-Stack Developer" },
-        { "label": "Duration", "value": "7 months of continuous development" },
-        { "label": "Platforms", "value": "Web app (PWA) · Android · Admin & inventory dashboard" }
-      ],
-      "metrics": [
-        { "value": "5.73M YER", "label": "Posted sales" },
-        { "value": "46.9%", "label": "Repeat customers", "sub": "out of 160 customers" },
-        { "value": "5.7 hrs", "label": "Median delivery" },
-        { "value": "−14.2", "label": "Cancellation drop", "sub": "from 34% to 19.8%" }
+        { "label": "Visit Storefront (joudafood.com)", "url": "https://www.joudafood.com" }
       ],
       "sections": [
         {
-          "title": "The Problem",
-          "text": "The store ran on 7 separate Google Sheets. As sales grew and warehouses multiplied, three problems emerged:",
+          "title": "Project at a Glance",
           "items": [
-            "Selling out-of-stock products due to delayed manual updates between store and warehouse",
-            "Hard to track cash and transfers held by drivers and POS staff",
-            "Verbal changes to invoices and quantities with no audit trail"
+            { "title": "Business", "text": "A specialty gluten-free food store in Yemen serving 1,800+ visitors across 4 warehouses and 6 staff members." },
+            { "title": "What Was Built", "text": "An Arabic (RTL) web storefront, an installable PWA and Android app, and a unified back office for inventory, order packing, delivery, and accounting." },
+            { "title": "Core Idea", "text": "Instead of juggling disconnected spreadsheets and manual re-entry, one database tracks every order from checkout to cash settlement with the delivery driver." }
           ]
         },
         {
-          "title": "Before & After",
-          "compare": [
-            { "label": "Data", "before": "7 separate sheets", "after": "One database for all operations" },
-            { "label": "Stock counts", "before": "Verbal corrections with no record", "after": "149 documented counts that found and reconciled 2,343 units of variance" },
-            { "label": "Financial control", "before": "Invoices could be deleted or edited", "after": "Deletion blocked; corrections via documented reversal entries" },
-            { "label": "Sales channels", "before": "Orders arrived at random", "after": "Online store, POS and driver management in one system" }
+          "title": "Operational Problems Addressed",
+          "text": "Running a cash-on-delivery store across multiple stock locations exposes four practical risks:",
+          "items": [
+            { "title": "Lost orders on unstable connections", "text": "A brief network drop right at checkout causes shoppers to abandon their purchase." },
+            { "title": "Stock and pricing mismatches", "text": "Selling items that already ran out, accepting expired coupons, or trusting client-submitted prices without server checks." },
+            { "title": "Cash-on-delivery custody gaps", "text": "Losing track of cash collected per driver, recording duplicate settlements, or accidentally deleting financial entries." },
+            { "title": "Exposed customer data", "text": "Leaving phone numbers, street addresses, and GPS pins exposed in daily operations tables or sequential tracking URLs." }
           ]
         },
         {
-          "title": "Business Impact",
-          "scroll": true,
+          "title": "How the System Handles Real Operations",
           "items": [
-            { "title": "Mobile-first shopping", "text": "83% of visits come from mobile. 1,793 visitors and 4,676 page views in the last 31 days." },
-            { "title": "Direct sales", "text": "Online orders worth 4.24M YER and POS sales worth 1.45M YER, across 4 warehouses and 6 active staff, in one system." },
-            { "title": "Cash & driver custody", "text": "79% of payments are cash. A dual custody ledger recorded over 1,190 entries; no order closes until it is settled financially and in stock." },
-            { "title": "In-store features", "text": "A gluten checker and a knowledge section, inside the store itself." }
+            { "title": "Checkout built for flaky networks", "text": "Both the web store and Android app save pending orders locally if connectivity drops and submit them automatically once the connection recovers, without creating duplicates." },
+            { "title": "Server-side pricing and stock reservation", "text": "Every order is verified on the server: prices are recalculated from the catalog, coupons and delivery zones are checked, and stock quantities are reserved atomically, releasing the hold automatically if saving fails." },
+            { "title": "Controlled packing and double-entry settlement", "points": [
+              "Packing verification: staff attach packing photos and expiry checks before handing orders to drivers.",
+              "Append-only accounting: duplicate writes are blocked via idempotency keys, hard deletes are prevented, and human errors are fixed through documented reversal entries.",
+              "Non-blocking checkout: order notifications and ad events run asynchronously so slow third-party APIs never stall a customer's purchase."
+            ] },
+            { "title": "Customer privacy and WhatsApp OTP", "points": [
+              "Sign-in and order lookup use rate-limited one-time codes (OTP) delivered via WhatsApp.",
+              "Customer PII (phone, address, coordinates) is isolated from daily operational tables, and GPS pins are purged automatically 30 days after order completion.",
+              "Public tracking links use random unguessable tokens rather than sequential order IDs."
+            ] },
+            { "title": "Rule-guarded ingredient assistant", "text": "Includes an AI helper for checking packaged food ingredients for celiac shoppers, constrained by deterministic code checks that block a \"safe\" label whenever any gluten or cross-contamination warning is detected." }
           ]
         },
         {
-          "title": "Technical Architecture",
+          "title": "Practical Value for the Business",
           "items": [
-            { "title": "Frontend", "text": "React + Vite as a PWA, wrapped with Capacitor for Android." },
-            { "title": "Backend & data", "text": "Supabase: PostgreSQL with RPC, Storage and Realtime. Hosted on Vercel." },
-            { "title": "Offline mode", "text": "A queue sends orders and stock movements once the network returns." }
-          ]
-        },
-        {
-          "title": "Key Decision: One Database",
-          "text": "The store and inventory were two projects with two databases and a sync job between them. Products got stuck and differences appeared. Instead of building message queues to hide the problem, I merged 18 store tables into the inventory database and removed the sync layer. Result: a single source of truth."
-        },
-        {
-          "title": "Reliability & Financial Safety",
-          "items": [
-            "Idempotency: 119 keys on invoices, stock movements and counts prevent duplicate operations on weak networks or repeated taps",
-            "Financial writes go only through server functions (service_role)",
-            "13 triggers block deletion of any financial or stock record; corrections are documented reversal entries in an audit log of 2,094 events"
-          ]
-        },
-        {
-          "title": "Real Production Fixes",
-          "items": [
-            "The profit report subtracted discounts after totals. The function now deducts 332,562 YER in discounts across 122 invoices",
-            "Duplicate WhatsApp agent orders: a 30-minute lock prevents two orders for the same customer"
+            { "title": "Tighter financial and stock control", "text": "Prevents overselling, blocks client-side price tampering, and eliminates duplicate driver settlements." },
+            { "title": "Resilient in unstable network markets", "text": "Keeps taking orders and running warehouse lookups during connectivity drops." },
+            { "title": "Protected records and customer privacy", "text": "Sensitive customer fields stay isolated and financial history cannot be casually erased." },
+            { "title": "Tech Stack", "text": "React · TypeScript · Tailwind CSS · Vite · PWA & Capacitor (Android) · Supabase (PostgreSQL, RPC, RLS)" }
           ]
         }
       ],
       "cta": {
-        "title": "Running a store with spreadsheets and scattered operations?",
-        "text": "Whether you run an online store, a branch network or a distribution company, I can build a system that connects sales, inventory and accounting in one place."
+        "title": "Planning a similar store or operations system?",
+        "text": "Whether you want to launch a branded web and Android store or connect your current sales to controlled inventory, delivery, and accounting workflows, I can design and build it around your operation."
       }
     },
     "inventory-system": {
       "title": "JoudaStock",
+      "tagline": "The operational back office behind Jouda: managing 4 warehouses, an offline-capable POS, and strict stock and cash controls.",
       "url": "https://stock.joudafood.com",
       "image": "/inventory-dashboard.jpg",
       "layout": "mobile",
-      "category": "Business Management Platform",
-      "problem": "The need for a fast, localized inventory and POS system suited for the Yemeni environment, supporting frequent internet outages and multiple user roles.",
-      "goal": "Build a comprehensive centralized system to manage inventory, employees, and finances, directly integrated with the JoudaFood platform to ensure accurate synchronization of operations.",
-      "role": "System Engineer & Frontend Developer. I programmed role-based dashboards and built the offline-reading capabilities.",
-      "solution": "Developed a responsive dashboard relying on offline-first reading via localStorage, with secure data syncing to cloud databases, optimized for tablet screens.",
-      "features": [
-        "Offline Support (Reading)",
-        "Role-based Access",
-        "Tablet-Optimized Dashboards",
-        "Real-time Stock Syncing"
+      "category": "Warehouse Management · POS · Financial Control",
+      "liveLinks": [
+        { "label": "Open JoudaStock Dashboard", "url": "https://stock.joudafood.com" }
       ],
-      "tech": [
-        "React",
-        "Tailwind CSS",
-        "Supabase",
-        "TypeScript",
-        "Vite"
-      ],
-      "challenges": "Managing system state during internet outages and clearly notifying users without disrupting warehouse workflows.",
-      "outcome": "Accelerated stock operations and reduced human errors, providing a comfortable interface for employees in varying lighting conditions.",
-      "lessons": "Deepened my knowledge in building Resilient Systems and understood how to design purely task-oriented interfaces without unnecessary embellishments."
+      "sections": [
+        {
+          "title": "System Overview",
+          "items": [
+            { "title": "Operational Context", "text": "Built to coordinate 4 warehouses, POS sales, and 6 staff members in an environment with frequent internet drops, sharing one live database with joudafood.com." },
+            { "title": "My Role", "text": "Designed the PostgreSQL schema and access policies, and built the tablet-friendly interfaces for cashier, warehouse prep, driver custody, and administration." }
+          ]
+        },
+        {
+          "title": "Key Engineering Decisions",
+          "items": [
+            { "title": "Offline catalog and stock lookups", "text": "Caches product and inventory state locally so warehouse staff and cashiers can keep checking items during internet outages with clear sync-state indicators." },
+            { "title": "Idempotent writes and audit history", "text": "Processes invoices, stock movements, and inventory counts through server-side RPCs protected by idempotency keys, database delete-locks, and an operations audit log." },
+            { "title": "Role-isolated views (RLS & RBAC)", "text": "Separates permissions across cashiers, packers, drivers, and managers at the PostgreSQL Row-Level Security layer." }
+          ]
+        },
+        {
+          "title": "Tech Stack",
+          "text": "React · TypeScript · Tailwind CSS · Supabase (PostgreSQL, RPC, RLS) · Vite"
+        }
+      ]
     },
     "malware-analysis": {
       "title": "Securefusion",
+      "tagline": "A Python analysis pipeline that inspects suspicious Windows executables using static checks, sandboxed execution, and threat intelligence matching.",
       "layout": "desktop",
-      "category": "Cybersecurity Project",
-      "problem": "Relying on a single method of malware detection often leaves gaps, allowing sophisticated threats to bypass security measures.",
-      "goal": "Develop an integrated cybersecurity project for analyzing suspicious Windows files through multiple detection methodologies.",
-      "role": "System Architect & Security Analyst. I designed the overall system workflow, integrated multiple analysis approaches, and worked on malware detection.",
-      "solution": "Built a comprehensive analysis pipeline that subjects suspicious files to static, dynamic, and machine learning-based assessments, cross-referenced with threat intelligence feeds.",
-      "features": [
-        "Static Analysis",
-        "Dynamic Analysis",
-        "Machine Learning Evaluation",
-        "Threat Intelligence Integration"
-      ],
-      "tech": [
-        "Python",
-        "Virtual Environments",
-        "ML Models",
-        "Threat Feeds"
-      ],
-      "challenges": "Safely executing and monitoring dynamic analysis without exposing the host system, and tuning the ML models to reduce false positives.",
-      "outcome": "Created a robust, multi-layered detection system capable of identifying complex malware that would otherwise evade basic signature-based scanners.",
-      "lessons": "Learned how different analysis techniques complement each other, and gained deep insights into Windows internals and malware evasion tactics."
+      "category": "Cybersecurity · Malware Analysis",
+      "sections": [
+        {
+          "title": "Problem & Goal",
+          "text": "Static file hashes and basic signature checks often miss packed or slightly modified malware. Securefusion combines static inspection, isolated runtime observation, and threat intelligence lookup into one automated Python workflow for evaluating suspicious Windows binaries."
+        },
+        {
+          "title": "How the Pipeline Works",
+          "items": [
+            { "title": "1. Static File Inspection", "text": "Extracts PE header metadata, imported libraries, and embedded strings without executing the sample." },
+            { "title": "2. Sandboxed Dynamic Analysis", "text": "Runs the executable inside an isolated virtual machine to monitor file, registry, and network activity without risking the host system." },
+            { "title": "3. ML Classification & IOC Matching", "text": "Evaluates behavioral features with a machine-learning model and cross-checks extracted indicators of compromise (IOCs) against threat intelligence feeds to cut down false positives." }
+          ]
+        },
+        {
+          "title": "Tech Stack",
+          "text": "Python · Isolated Virtual Machines (Sandbox) · Machine Learning · Threat Intelligence Feeds"
+        }
+      ]
     },
     "masarcode": {
       "title": "MasarCode",
+      "tagline": "An open Arabic reference for learning web development, PostgreSQL, and Supabase, built for comfortable long-form technical reading.",
+      "url": "https://web-dev-roadmap-ar.netlify.app/",
       "image": "/masarcode.png",
       "layout": "desktop",
-      "category": "Educational Platform",
-      "problem": "The lack of Arabic technical platforms that combine high-quality content with beautiful typography-driven design and fast search.",
-      "goal": "Build a high-performance Arabic educational platform focused on the reading experience, providing professional content on web development, Supabase, and PostgreSQL.",
-      "role": "Frontend Developer & Platform Designer. I designed and built the site using Astro and MDX, implementing features like smart search and typography controls.",
-      "solution": "Leveraged the Astro framework to deliver lightning-fast pages, supporting user control over font size, font family, themes, and a built-in search engine.",
-      "features": [
-        "Fast Command Palette Search",
-        "Smart Reader Settings",
-        "Glassmorphism Navbar",
-        "Perfect RTL Arabic Support"
+      "category": "Technical Documentation · Education",
+      "liveLinks": [
+        { "label": "Open MasarCode", "url": "https://web-dev-roadmap-ar.netlify.app/" }
       ],
-      "tech": [
-        "Astro",
-        "React",
-        "Tailwind CSS",
-        "MDX"
-      ],
-      "challenges": "Maintaining perfect RTL alignment when mixing English technical terms with Arabic explanations, and implementing a multi-theme system.",
-      "outcome": "Launched an interactive book with a modern look that provides a seamless reading experience akin to global tech companies documentation.",
-      "lessons": "Deepened my knowledge in Astro architecture and understood the critical role of typography and whitespace in elevating technical content.",
-      "url": "https://web-dev-roadmap-ar.netlify.app/"
+      "sections": [
+        {
+          "title": "Why I Built It",
+          "text": "Many Arabic programming tutorials suffer from broken bidirectional (RTL/LTR) alignment when mixing Arabic explanations with English code snippets, along with heavy page loads. MasarCode organizes practical web and database guides into a clean, readable reference."
+        },
+        {
+          "title": "Implementation Highlights",
+          "items": [
+            { "title": "Static performance with Astro & MDX", "text": "Generates lightweight static pages that load quickly on mobile connections without shipping unnecessary client-side JavaScript." },
+            { "title": "Clean RTL + code typography", "text": "Tuned bidirectional layout rules so inline English terms and code blocks align naturally inside Arabic paragraphs." },
+            { "title": "Instant search and reader controls", "text": "Includes a client-side command-palette search and reader preferences for font size, typeface, and light/dark themes." }
+          ]
+        },
+        {
+          "title": "Tech Stack",
+          "text": "Astro · React · TypeScript · Tailwind CSS · MDX"
+        }
+      ]
     },
     "asir": {
       "title": "Asir Store",
+      "tagline": "A bilingual e-commerce storefront PWA focused on clean product presentation and a quick mobile cart flow.",
       "image": "/asir.png",
       "layout": "desktop",
-      "category": "E-commerce Store",
-      "problem": "Traditional e-commerce stores are often cluttered and lack a visual identity that highlights product quality, reducing customer engagement.",
-      "goal": "Build a modern storefront focused on brand storytelling (Editorial Design) and delivering a seamless, fast shopping experience.",
-      "role": "Frontend Developer. I built the entire storefront, from component architecture to programming the shopping cart and PWA support.",
-      "solution": "Developed a Progressive Web App (PWA) using React and Tailwind CSS, featuring visually engaging sections (Manifesto, Featured Grid) and a quick sidebar cart.",
-      "features": [
-        "Editorial Layout Design",
-        "Progressive Web App (PWA) Support",
-        "Quick Sidebar Cart",
-        "Multi-language Support (AR/EN)"
-      ],
-      "tech": [
-        "React",
-        "Vite",
-        "Tailwind CSS",
-        "TypeScript"
-      ],
-      "challenges": "Building a native-like user experience on mobile browsers while maintaining ultra-fast load times.",
-      "outcome": "An elegant, ready-to-use storefront that highlights premium products and boosts conversion rates through a frictionless checkout experience.",
-      "lessons": "The importance of typography and whitespace in showcasing premium products, and how PWAs can often replace the need for native apps."
+      "category": "E-Commerce · PWA",
+      "sections": [
+        {
+          "title": "Overview",
+          "text": "Many local storefronts crowd mobile screens with popups and heavy banners that get in the way of browsing. Asir Store is a clean, installable Progressive Web App (PWA) storefront centered on clear product imagery, typography, and fast cart access."
+        },
+        {
+          "title": "What Was Built",
+          "items": [
+            { "title": "Slide-over cart drawer", "text": "Lets shoppers adjust item quantities and review order totals right from a side drawer without leaving the catalog." },
+            { "title": "Full Arabic & English switching (RTL/LTR)", "text": "Instant language and layout direction switching with matched typography for both Arabic and English." },
+            { "title": "Installable PWA experience", "text": "Built with React, TypeScript, and Vite for responsive mobile navigation and home-screen installation." }
+          ]
+        },
+        {
+          "title": "Tech Stack",
+          "text": "React · TypeScript · Vite · Tailwind CSS · PWA"
+        }
+      ]
     }
-  },
-  "contact": {
-    "title": "Contact & Availability",
-    "subtitle": "Open to training opportunities in financial systems, remote roles, and freelance projects. Reach out to discuss projects, collaborations, or just to say hi.",
-    "whatsappCta": "Discuss a Project on WhatsApp",
-    "emailCta": "mohanaje7@gmail.com",
-    "timezone": "Based in Yemen (UTC+3) • Open to clients & teams worldwide",
-    "status": "Available for projects, remote roles & financial-security training"
   },
   "pricing": {
     "backHome": "Home",
-    "viewJoudaCase": "jouda Case Study",
+    "viewJoudaCase": "Jouda Case Study",
     "currencyLabel": "Select Currency",
-    "title": "Your Own Store, Tailored to Your Business",
-    "subtitle": "From a simple store for taking orders to an integrated sales and inventory system. Pick the starting point that fits you.",
+    "title": "Your Own Store, Built Around Your Operation",
+    "subtitle": "From a focused online store for taking orders to a connected sales, inventory, and POS system. Pick the starting point that fits your business.",
     "tiersSectionTitle": "Packages",
     "recommendedBadge": "Best for active stores",
     "startingFrom": "Starting from",
@@ -471,74 +297,74 @@
     "tiers": {
       "starter": {
         "name": "Launch",
-        "description": "Start taking orders through your own store instead of scattered chats.",
+        "description": "Start taking orders through your own branded store instead of scattered chat messages.",
         "features": [
-          "Fast mobile-friendly storefront.",
-          "Shopping cart, favorites, and discount coupons.",
-          "Dashboard for products, stock, and orders.",
-          "Share products with images and prices on WhatsApp."
+          "Fast mobile-first storefront.",
+          "Shopping cart, wishlist, and discount coupons.",
+          "Admin dashboard for products, stock, and orders.",
+          "One-tap product links with previews for WhatsApp."
         ],
         "cta": "Choose Launch"
       },
       "growth": {
         "name": "Growth",
-        "description": "Streamline delivery, keep customers updated, and encourage repeat orders.",
+        "description": "Simplify delivery pinning, keep buyers updated automatically, and encourage repeat orders.",
         "features": [
           "Everything in Launch.",
-          "Map delivery pin and automatic fee calculation.",
-          "Automatic order status notifications.",
-          "Easy reordering and special offers.",
-          "SEO-friendly content pages."
+          "Map delivery pin with automatic fee calculation.",
+          "Automated order status updates for customers.",
+          "One-tap reordering and promotional offers.",
+          "Search-friendly (SEO) content pages."
         ],
         "cta": "Choose Growth"
       },
       "ecosystem": {
         "name": "Full Ecosystem",
-        "description": "Your store, inventory, and POS in one connected system built to scale.",
+        "description": "Your online store, warehouses, and POS connected in one system built for daily operations.",
         "features": [
           "Everything in Growth.",
-          "Android app.",
-          "Smart AI assistant for shoppers.",
-          "POS and multi-warehouse sync.",
-          "Team training and full handover."
+          "Published Android app connected to your store.",
+          "Smart assistant for shopper questions.",
+          "POS terminal and multi-warehouse stock sync.",
+          "Staff training and full system handover."
         ],
         "cta": "Discuss Your Project"
       }
     },
     "estimator": {
       "title": "Cost & Timeline Estimator",
-      "subtitle": "Select a base package and pick the add-ons your business needs to see an estimate before reaching out.",
+      "subtitle": "Pick a base package and toggle any add-ons your store needs to see an instant budget and timeline estimate.",
       "step1": "1. Base Package",
       "step2": "2. Optional Add-ons",
-      "includedNote": "Already included in {{tierName}}:",
+      "includedNote": "Included in {{tierName}}:",
       "summaryTitle": "Estimate Summary",
       "buildTotal": "Estimated project cost",
       "timelineLabel": "Estimated timeline",
       "timelineRange": "{{min}}–{{max}} weeks (estimated)",
-      "disclaimer": "Final pricing and delivery timeline are confirmed after reviewing your exact scope.",
+      "disclaimer": "Final scope, price, and delivery schedule are confirmed after reviewing your exact requirements.",
       "whatsappCta": "Request a Quote on WhatsApp"
     },
     "addons": {
       "items": {
         "androidApp": {
           "title": "Android App",
-          "desc": "Mobile app connected to your store and ready to publish."
+          "desc": "Mobile app connected to your store and ready for release."
         },
         "aiAssistant": {
           "title": "Smart Customer Assistant",
-          "desc": "Answers shopper questions and recommends matching products."
+          "desc": "Answers shopper questions and suggests matching products."
         },
         "multiBranchPos": {
           "title": "POS & Multi-Warehouse",
           "desc": "Connects cashier counters and stockrooms with live stock updates."
         },
         "bilingual": {
-          "title": "Arabic & English Store",
-          "desc": "Seamless language switching for shoppers and admin staff."
+          "title": "Arabic & English Storefront",
+          "desc": "Full RTL/LTR language switching across store and admin."
         },
         "catalogSetup": {
-          "title": "Setup for up to {{count}} products",
-          "desc": "Image prep, categories, and product entry before launch."
+          "title": "Catalog setup (up to {{count}} products)",
+          "desc": "Category structure, image prep, and product entry before launch."
         }
       }
     },
@@ -546,23 +372,23 @@
       "title": "Frequently Asked Questions",
       "items": [
         {
-          "q": "Are there monthly costs?",
-          "a": "Yes, hosting, database, and third-party services have separate running costs. We clarify them before starting based on your store's needs."
+          "q": "Are there monthly running costs?",
+          "a": "Yes. Hosting, database usage, and any third-party services (such as OTP messaging) are billed directly by their providers. I outline the exact expected running costs upfront based on your store's size."
         },
         {
-          "q": "Do I own the store?",
-          "a": "Yes, you receive the system, data, and agreed handover rights in the contract, with zero commission on your sales."
+          "q": "Do I own the store and data?",
+          "a": "Yes. You receive the system, database, and operational accounts under the agreed contract, with zero commission taken on your sales."
         },
         {
-          "q": "How do payments and warranty work?",
-          "a": "40% at project kickoff, 30% on staging completion, and 30% on final delivery. Includes 30-day bug fixes within the agreed scope."
+          "q": "How do payments and support work?",
+          "a": "40% at kickoff, 30% upon staging review, and 30% at final launch. Every delivery includes 30 days of bug-fix warranty covering the agreed scope."
         }
       ]
     },
     "finalCta": {
-      "title": "Need custom requirements?",
-      "subtitle": "Let's discuss your needs and define the right solution and budget.",
-      "button": "Get in Touch to Discuss"
+      "title": "Have custom requirements outside these packages?",
+      "subtitle": "Get in touch to walk through your workflow and define the right scope and budget.",
+      "button": "Discuss Your Project"
     }
   }
 }

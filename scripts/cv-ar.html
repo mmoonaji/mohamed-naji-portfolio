@@ -1,182 +1,216 @@
 <!doctype html>
-<!-- CV source (Arabic). Regenerate public/cv-ar.pdf after editing:
-     chrome --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="public\cv-ar.pdf" "file:///F:/Projects/mohamed-naji-portfolio/scripts/cv-ar.html" -->
+<!-- CV source (Arabic single-column professional format). Regenerate public/cv-ar.pdf after editing:
+     "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="public\cv-ar.pdf" "file:///F:/Projects/mohamed-naji-portfolio/scripts/cv-ar.html" -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>محمد ناجي — السيرة الذاتية</title>
+<title>محمد ناجي - السيرة الذاتية</title>
 <style>
-  @page { size: A4; margin: 11mm 14mm 9mm; }
-  @media screen { body { width: 210mm; margin: 0 auto; padding: 11mm 14mm 9mm; } }
+  @page { size: A4; margin: 10.5mm 14mm 10mm; }
+  @media screen { body { width: 210mm; margin: 0 auto; padding: 10.5mm 14mm 10mm; } }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  :root { --ink: #101820; --muted: #5b6673; --accent: #0b5c6b; --rule: #d5dde4; }
-  @font-face {
-    font-family: 'Beiruti';
-    src: url('../public/Beiruti-VariableFont_wght.ttf') format('truetype');
-    font-weight: 300 900;
-  }
-  html, body { background: #fff; }
+  html, body { background: #fff; color: #111; }
   body {
-    font-family: 'Beiruti', "Segoe UI", Tahoma, sans-serif;
-    color: var(--ink);
-    font-size: 9.6pt;
-    line-height: 1.45;
+    font-family: "Segoe UI", Calibri, Tahoma, Arial, sans-serif;
+    font-size: 9.5pt;
+    line-height: 1.44;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
+  a { color: #111; text-decoration: none; }
   .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
 
-  header { border-bottom: 2.2px solid var(--accent); padding-bottom: 7px; }
-  h1 { font-size: 24pt; font-weight: 700; line-height: 1.15; }
-  .headline { color: var(--accent); font-size: 10.5pt; font-weight: 600; margin-top: 1px; }
-  .contact { margin-top: 4px; color: var(--muted); font-size: 8.9pt; }
-  .contact span + span::before { content: "  •  "; color: var(--rule); }
-  .contact a { color: var(--muted); text-decoration: none; }
+  header { text-align: center; margin-bottom: 7px; }
+  h1 {
+    font-size: 20.5pt;
+    font-weight: 700;
+    line-height: 1.18;
+  }
+  .contact {
+    margin-top: 3.5px;
+    font-size: 8.9pt;
+    color: #222;
+  }
+  .sep { color: #777; margin: 0 5px; }
 
   section { margin-top: 7px; }
   h2 {
-    font-size: 9pt; font-weight: 700; letter-spacing: 0.2px;
-    color: var(--accent); padding-bottom: 1px; border-bottom: 1px solid var(--rule);
-    margin-bottom: 5px;
+    font-size: 9.9pt;
+    font-weight: 700;
+    border-bottom: 0.9px solid #111;
+    padding-bottom: 1.5px;
+    margin-bottom: 4.5px;
   }
-  p.summary { text-align: justify; }
 
-  .entry { margin-bottom: 5px; }
+  .summary {
+    font-size: 9.35pt;
+    color: #181818;
+  }
+
+  .entry { margin-bottom: 5.5px; }
   .entry:last-child { margin-bottom: 0; }
-  .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-  .entry-title { font-weight: 700; font-size: 9.9pt; }
-  .entry-title .org { font-weight: 600; color: var(--accent); }
-  .entry-meta { color: var(--muted); font-size: 8.7pt; white-space: nowrap; }
-  .entry-sub { color: var(--muted); font-size: 8.9pt; margin-top: 1px; }
-  ul { list-style: none; margin-top: 2px; }
-  li { padding-right: 11px; position: relative; margin-bottom: 1.2px; text-align: justify; }
-  li::before { content: ""; position: absolute; right: 1px; top: 0.62em; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .title { font-weight: 700; font-size: 9.7pt; }
+  .sub { font-weight: 600; font-size: 9.05pt; color: #2b2b2b; }
+  .meta { font-size: 8.85pt; color: #222; white-space: nowrap; }
+  .meta-sub { font-size: 8.75pt; color: #333; white-space: nowrap; }
+  .proj-stack { font-weight: 400; font-size: 8.85pt; color: #333; }
 
-  .skill-row { display: flex; gap: 8px; margin-bottom: 2px; }
-  .skill-row b { flex: 0 0 100px; font-size: 9.2pt; }
-  .skill-row span { flex: 1; }
+  ul {
+    list-style: none;
+    margin-top: 2px;
+  }
+  li {
+    position: relative;
+    padding-right: 12px;
+    margin-bottom: 1.6px;
+    font-size: 9.25pt;
+    color: #151515;
+  }
+  li:last-child { margin-bottom: 0; }
+  li::before {
+    content: "•";
+    position: absolute;
+    right: 1px;
+    top: 0;
+    color: #111;
+    font-weight: 700;
+  }
 
-  .certs { columns: 2; column-gap: 18px; }
-  .certs li { break-inside: avoid; text-align: right; margin-bottom: 2px; }
-  .certs .issuer { color: var(--muted); }
+  .skills-list { font-size: 9.25pt; }
+  .skills-list div { margin-bottom: 2px; }
+  .skills-list div:last-child { margin-bottom: 0; }
+  .skills-list b { font-weight: 700; }
 </style>
 </head>
 <body>
-<div class="page">
   <header>
     <h1>محمد ناجي</h1>
-    <div class="headline">خريج أمن سيبراني · مطور برمجيات آمنة</div>
     <div class="contact">
-      <span>صنعاء، اليمن</span>
-      <span class="ltr">+967 770 859 270</span>
-      <span class="ltr"><a href="mailto:mohanaje7@gmail.com">mohanaje7@gmail.com</a></span>
-      <span class="ltr"><a href="https://github.com/mmoonaji">github.com/mmoonaji</a></span>
+      <span>صنعاء، اليمن</span><span class="sep">|</span><span class="ltr">+967 770 859 270</span><span class="sep">|</span><span class="ltr"><a href="mailto:mohanaje7@gmail.com">mohanaje7@gmail.com</a></span><span class="sep">|</span><span class="ltr"><a href="https://github.com/mmoonaji">github.com/mmoonaji</a></span><span class="sep">|</span><span class="ltr"><a href="https://www.joudafood.com">joudafood.com</a></span>
     </div>
   </header>
 
   <section>
-    <h2>الملخص</h2>
+    <h2>نبذة</h2>
     <p class="summary">
-      خريج أمن سيبراني (بكالوريوس 2026، والشهادة قيد الاستلام) بخبرة عملية في بناء وتشغيل أنظمة إنتاجية تتعامل مع
-      سجلات مالية ومخزون وبيانات عملاء. يشمل العمل العملي تحليل البرمجيات الخبيثة الساكن والديناميكي، وتقييم الثغرات،
-      وفحص الشبكات، إلى جانب تطبيق فعلي لسجلات التدقيق والمعاملات المانعة للتكرار والتحكم بالصلاحيات. أبحث عن فرصة
-      تدريبية في شركة أنظمة مالية لتطبيق أساسيات الأمن السيبراني على العمليات المصرفية، واكتشاف الهجمات الإلكترونية
-      والاستجابة لها.
+      خريج بكالوريوس أمن سيبراني (2026) ومطور ويب متكامل (<span class="ltr">Full-Stack</span>). طوّرت وشغّلت منظومة تجارة إلكترونية وإدارة مخازن ونقاط بيع في بيئة عمل فعلية باستخدام <span class="ltr">React</span> و<span class="ltr">TypeScript</span> و<span class="ltr">PostgreSQL</span>، إلى جانب بناء أدوات لتحليل البرمجيات الخبيثة وفحص الشبكات.
     </p>
+  </section>
+
+  <section>
+    <h2>الخبرة العملية</h2>
+
+    <div class="entry">
+      <div class="row">
+        <div class="title">منصة جودة (<span class="ltr">Jouda &amp; JoudaStock | joudafood.com</span>)</div>
+        <div class="meta">أبريل 2026 – ديسمبر 2026</div>
+      </div>
+      <div class="row">
+        <div class="sub">مطور ويب متكامل (<span class="ltr">Full-Stack Developer</span>)</div>
+        <div class="meta-sub">صنعاء، اليمن</div>
+      </div>
+      <ul>
+        <li>بناء وتشغيل متجر إلكتروني عربي (<span class="ltr">React, TypeScript, PWA/Android</span>) ونظام إدارة مخزون ونقاط بيع يخدم 4 مستودعات و6 موظفين وأكثر من 1,800 زائر.</li>
+        <li>إضافة التخزين المحلي وحفظ الطلبات أثناء انقطاع الإنترنت لضمان استمرار البيع والبحث في المخازن ومزامنة العمليات تلقائياً عند عودة الاتصال.</li>
+        <li>نقل احتساب الأسعار والتحقق من الكوبونات وحجز المخزون وتسوية عهدة الموصلين إلى دوال الخادم في <span class="ltr">PostgreSQL (Supabase RPC)</span> مع تفعيل صلاحيات الأدوار وسياسات الوصول (<span class="ltr">RLS</span>).</li>
+        <li>ضبط القيود المالية بمنع الحذف المباشر للعمليات على مستوى قاعدة البيانات، واستخدام مفاتيح عدم التكرار (<span class="ltr">Idempotency</span>) والقيود العكسية لتصحيح الأخطاء مع سجل تدقيق للعمليات.</li>
+        <li>فصل بيانات العملاء الشخصية (الهواتف والعناوين وإحداثيات التوصيل) عن جداول التشغيل اليومية، واستخدام رموز تتبع عشوائية مع حذف الإحداثيات تلقائياً بعد 30 يوماً من تسليم الطلب.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <div class="title"><span class="ltr">Deep Safer</span></div>
+        <div class="meta">تدريب عملي (شهر واحد)</div>
+      </div>
+      <div class="row">
+        <div class="sub">متدرب أمن سيبراني</div>
+        <div class="meta-sub">صنعاء، اليمن</div>
+      </div>
+      <ul>
+        <li>تدريب عملي على مراقبة الشبكات وفحص الثغرات الأمنية وتحليل التهديدات في بيئات مختبرية وتشغيلية.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>المشاريع التقنية</h2>
+
+    <div class="entry">
+      <div class="row">
+        <div class="title"><span class="ltr">Securefusion</span> <span class="proj-stack">| <span class="ltr">Python, Virtual Machines, Machine Learning, Threat Intelligence</span></span></div>
+      </div>
+      <ul>
+        <li>بناء أداة بلغة <span class="ltr">Python</span> لفحص ملفات <span class="ltr">Windows</span> المشبوهة عبر التحليل الساكن، والتشغيل الديناميكي في بيئة معزولة (<span class="ltr">Sandbox</span>)، والتصنيف بنماذج تعلم الآلة.</li>
+        <li>مطابقة مؤشرات الاختراق المستخرجة (<span class="ltr">IOCs</span>) مع مصادر استخبارات التهديدات لرصد العينات التي تتجاوز الفحص المبني على التواقيع.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <div class="title"><span class="ltr">MasarCode</span> <span class="proj-stack">| <span class="ltr">Astro, React, TypeScript, Tailwind CSS, MDX</span></span></div>
+        <div class="meta ltr"><a href="https://web-dev-roadmap-ar.netlify.app">web-dev-roadmap-ar.netlify.app</a></div>
+      </div>
+      <ul>
+        <li>تطوير موقع توثيق تقني عربي سريع لشرح تطوير الويب و<span class="ltr">PostgreSQL</span> و<span class="ltr">Supabase</span>، يتضمن بحثاً فورياً وخيارات للتحكم بالخطوط والقراءة.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <div class="title"><span class="ltr">Smartory</span> <span class="proj-stack">| <span class="ltr">Python, MySQL, Bash, Microsoft Visio</span></span></div>
+      </div>
+      <ul>
+        <li>رسم مسارات العمل المخزنية في <span class="ltr">Visio</span> وبناء نظام إدارة مخزون بقاعدة بيانات <span class="ltr">MySQL</span> ولغة <span class="ltr">Python</span> مع سكربتات <span class="ltr">Bash</span> لأتمتة التقارير والمهام الدورية.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <div class="title"><span class="ltr">Nmap Recon Script</span> <span class="proj-stack">| <span class="ltr">Bash, Nmap, Linux</span></span></div>
+      </div>
+      <ul>
+        <li>كتابة سكربت سطر أوامر يعتمد على <span class="ltr">Nmap</span> و<span class="ltr">Bash</span> لأتمتة اكتشاف الأجهزة المتصلة وفحص المنافذ المفتوحة وتلخيص الخدمات المكشوفة.</li>
+      </ul>
+    </div>
   </section>
 
   <section>
     <h2>التعليم</h2>
     <div class="entry">
-      <div class="entry-head">
-        <div class="entry-title">بكالوريوس الأمن السيبراني <span class="org">— جامعة الرشيد الذكية</span>، صنعاء، اليمن</div>
-        <div class="entry-meta">سبتمبر 2021 – تخرج 2026</div>
+      <div class="row">
+        <div class="title">جامعة الرشيد الذكية</div>
+        <div class="meta">سبتمبر 2021 – 2026</div>
       </div>
-      <div class="entry-sub">الشهادة قيد الاستلام · مقررات ذات صلة: التحقيق الجنائي الرقمي · إدارة التهديدات والمخاطر</div>
+      <div class="row">
+        <div class="sub">بكالوريوس الأمن السيبراني (مقررات ذات صلة: التحقيق الجنائي الرقمي، إدارة التهديدات والمخاطر)</div>
+        <div class="meta-sub">صنعاء، اليمن</div>
+      </div>
     </div>
   </section>
 
   <section>
-    <h2>التدريب العملي</h2>
-    <div class="entry">
-      <div class="entry-head">
-        <div class="entry-title">متدرب أمن سيبراني <span class="org">— Deep Safer</span></div>
-        <div class="entry-meta">تدريب عملي لمدة شهر</div>
-      </div>
-      <ul>
-        <li>أكملت تدريباً عملياً شمل مفاهيم الأمن الأساسية، وسير العمل التقني، وبيئات الأمن السيبراني الواقعية.</li>
-      </ul>
+    <h2>المهارات التقنية</h2>
+    <div class="skills-list">
+      <div><b>لغات البرمجة:</b> <span class="ltr">Python, TypeScript, JavaScript, SQL, Bash, HTML/CSS</span></div>
+      <div><b>تطوير الواجهات والويب:</b> <span class="ltr">React, Astro, Tailwind CSS, Vite, PWA (Offline-First)</span></div>
+      <div><b>الأنظمة الخلفية وقواعد البيانات:</b> <span class="ltr">PostgreSQL, Supabase (RPC, RLS, Auth), MySQL</span>، تصميم السجلات المالية المانعة للتكرار</div>
+      <div><b>الأمن السيبراني والأدوات:</b> تحليل البرمجيات الخبيثة (الساكن والديناميكي)، تقييم الثغرات، <span class="ltr">Nmap</span>، تحليل <span class="ltr">IOCs</span>، <span class="ltr">RBAC, Linux, Git, GitHub</span></div>
     </div>
   </section>
 
   <section>
-    <h2>المشاريع</h2>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div class="entry-title">jouda &amp; JoudaStock <span class="org">— منصة تجارة إلكترونية ومخزون ونقاط بيع</span></div>
-        <div class="entry-meta">مهندس النظم والمطور الرئيسي · 2026</div>
-      </div>
-      <ul>
-        <li>بنيت وشغّلت متجراً حياً ومحرك مخزون متعدد المستودعات ونظام نقاط بيع يعمل دون اتصال، يخدم أكثر من 1,800 زائر و4 مستودعات و6 موظفين.</li>
-        <li>هندست ضوابط مالية: 119 مفتاح idempotency على الفواتير وحركات المخزون والجرد لمنع تكرار العمليات، و13 مشغّلاً (Trigger) في قاعدة البيانات يمنع حذف السجلات المالية، وقيود عكسية موثقة للتصحيحات، وسجل تدقيق من 2,094 حدثاً.</li>
-        <li>حصرت الكتابة المالية في دوال الخادم فقط، ودمجت 18 جدولاً للمتجر في قاعدة بيانات PostgreSQL واحدة (Supabase)، فأزلت الانحراف بين النظامين وأنشأت مصدراً واحداً للحقيقة.</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div class="entry-title">Securefusion <span class="org">— منصة تحليل البرمجيات الخبيثة</span></div>
-        <div class="entry-meta">مهندس النظم ومحلل أمني</div>
-      </div>
-      <ul>
-        <li>صممت خط تحليل بلغة Python يقيّم ملفات Windows المشبوهة عبر التحليل الساكن، والتحليل الديناميكي في بيئة معزولة، وكشف البرمجيات الخبيثة بتعلّم الآلة.</li>
-        <li>دمجت مصادر استخبارات التهديدات لإثراء مؤشرات الاختراق (IOCs) وتصنيف سلوك البرمجيات الخبيثة، بما يقلل الاعتماد على التوقيعات وحدها.</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div class="entry-title">Network Scanner &amp; Port Analyzer <span class="org">— قيد التطوير</span></div>
-        <div class="entry-meta">مطور · <span class="ltr">Nmap, Bash, Linux</span></div>
-      </div>
-      <ul>
-        <li>أطوّر أداة على Linux لأتمتة اكتشاف الأجهزة وتعداد المنافذ والخدمات عبر Nmap، وتلخيص الخدمات المكشوفة للمراجعة.</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div class="entry-title">Smartory <span class="org">— نظام إدارة مخزون مدعوم بالذكاء الاصطناعي</span></div>
-        <div class="entry-meta">مطور · مشروع 3 أشهر</div>
-      </div>
-      <ul>
-        <li>بنيت نظام إدارة مخزون باستخدام Python وأتمتة Bash وMySQL، ونمذجت مسارات النظام في Microsoft Visio.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>المهارات</h2>
-    <div class="skill-row"><b>الأمن</b><span>تحليل البرمجيات الخبيثة الساكن والديناميكي، تقييم الثغرات، إدارة التهديدات والمخاطر، استخبارات التهديدات وتصنيف مؤشرات الاختراق (IOCs)، فحص الشبكات (Nmap)، البرمجة الآمنة، التحكم بالوصول.</span></div>
-    <div class="skill-row"><b>الأنظمة المالية</b><span>المعاملات المانعة للتكرار (Idempotent)، سجلات وتتبع التدقيق، التصحيح بالقيود العكسية، التحكم بالوصول حسب الدور (RBAC)، PostgreSQL / Supabase (RLS، RPC)، التصميم الذي يعمل دون اتصال.</span></div>
-    <div class="skill-row"><b>اللغات والأدوات</b><span>Python، Bash، SQL (MySQL، PostgreSQL)، Linux، Git وGitHub، Nmap، البيئات الافتراضية، React وTypeScript (تطوير ويب)، Microsoft Visio.</span></div>
-    <div class="skill-row"><b>اللغات</b><span>العربية (اللغة الأم) · الإنجليزية (دبلوم لغة إنجليزية، 2021)</span></div>
-  </section>
-
-  <section>
-    <h2>الشهادات والدورات</h2>
-    <ul class="certs">
-      <li>تقييم الثغرات <span class="issuer">— Securway، 2024</span></li>
-      <li>أساسيات الأمن السيبراني <span class="issuer">— منصة سطر، 2024</span></li>
-      <li>Linux 101 <span class="issuer">— منصة سطر، 2024</span></li>
-      <li>Python 101 <span class="issuer">— منصة سطر، 2024</span></li>
-      <li>Git Essentials <span class="issuer">— منصة سطر، 2024</span></li>
-      <li>مقدمة في الأمن السيبراني <span class="issuer">— Cisco Networking Academy، 2022</span></li>
-      <li>الرخصة الدولية لقيادة الحاسوب (ICDL) <span class="issuer">— معهد الاتصالات، 2021</span></li>
-      <li>دبلوم اللغة الإنجليزية <span class="issuer">— معهد ExcelETA، 2021</span></li>
+    <h2>الدورات واللغات</h2>
+    <ul>
+      <li><b>الشهادات والدورات:</b> تقييم الثغرات الأمنية (<span class="ltr">Securway</span>، 2024)، مقدمة في الأمن السيبراني (<span class="ltr">Cisco Networking Academy</span>، 2022)، مسار أساسيات الأمن السيبراني و<span class="ltr">Linux</span> و<span class="ltr">Python</span> (منصة سطر، 2024)</li>
+      <li><b>اللغات:</b> العربية (اللغة الأم)، الإنجليزية (مستوى متوسط في العمل والقراءة التقنية؛ دبلوم لغة إنجليزية من معهد إكسل)</li>
     </ul>
   </section>
-</div>
 </body>
 </html>

@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import { Shield, ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
 
-type Item = string | { title: string; text?: string };
+type Item = string | { title: string; text?: string; points?: string[] };
 type Compare = { label: string; before: string; after: string };
 type Section = { title: string; text?: string; items?: Item[]; compare?: Compare[]; scroll?: boolean };
 
@@ -202,10 +202,20 @@ export function CaseStudy() {
                     const entry = typeof item === 'string' ? { title: item } : item;
                     return (
                       <li key={i} className={`${rowDivider} px-4 py-3.5 flex flex-col gap-1`}>
-                        {entry.text ? (
+                        {entry.text || entry.points ? (
                           <>
                             <h3 className="text-[16px] font-medium text-black leading-[1.65]">{entry.title}</h3>
-                            <p className="text-base text-[#48484A] leading-[1.65]">{entry.text}</p>
+                            {entry.text && <p className="text-base text-[#48484A] leading-[1.65]">{entry.text}</p>}
+                            {entry.points && (
+                              <ul className="mt-1 flex flex-col gap-1.5">
+                                {entry.points.map((point, j) => (
+                                  <li key={j} className="flex items-start gap-2 text-base text-[#48484A] leading-[1.65]">
+                                    <span aria-hidden="true" className="mt-2.5 size-1.5 shrink-0 rounded-full bg-[#8E8E93]" />
+                                    <span>{point}</span>
+                                  </li>
+                                ))}
+                              </ul>
+                            )}
                           </>
                         ) : (
                           <p className="text-[16px] text-black leading-[1.65]">{entry.title}</p>
